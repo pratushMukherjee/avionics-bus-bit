@@ -1,0 +1,5 @@
+# Mark the next 1553 payload word as "late" so the bus reports timing fault.
+SEED 4
+INJECT TIMING_VIOLATION next
+SEND_1553 rt=3 tr=0 sa=5 wc=1 data=0x5555
+EXPECT_FAULT timing

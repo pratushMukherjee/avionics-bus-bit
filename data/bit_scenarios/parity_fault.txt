@@ -1,0 +1,5 @@
+# Flip the parity bit on the next 1553 data word.
+SEED 2
+INJECT PARITY_FLIP next
+SEND_1553 rt=3 tr=0 sa=5 wc=1 data=0xAAAA
+EXPECT_FAULT parity_error

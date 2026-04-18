@@ -1,0 +1,5 @@
+# Nominal 1553 + CAN traffic, no injected faults, no expected faults.
+SEED 1
+SEND_1553 rt=3 tr=0 sa=5 wc=2 data=0x1234,0xABCD
+SEND_1553 rt=7 tr=0 sa=1 wc=1 data=0xBEEF
+SEND_CAN id=0x123 data=DEADBEEF

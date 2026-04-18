@@ -1,0 +1,5 @@
+# Corrupt the CRC-15 on a CAN frame; receiver CRC check must fail.
+SEED 3
+INJECT CRC_CORRUPT mask=0x7FFF next
+SEND_CAN id=0x123 data=DEADBEEF
+EXPECT_FAULT crc_error

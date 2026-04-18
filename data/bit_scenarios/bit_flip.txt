@@ -1,0 +1,7 @@
+# Inject a single-bit flip in a 1553 data word payload.
+# The flipped bit changes an odd-parity-16 stream, so the RT should
+# flag a message_error / parity error.
+SEED 1
+INJECT BIT_FLIP pos=7 next
+SEND_1553 rt=3 tr=0 sa=5 wc=1 data=0x1234
+EXPECT_FAULT parity_error
