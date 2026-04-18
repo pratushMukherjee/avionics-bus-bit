@@ -1,0 +1,5 @@
+# Sample CAN 2.0A frames. Format: ID data_hex
+0x123  DEADBEEF
+0x456  0011223344556677
+0x7FF  FF
+0x0A0  CAFE

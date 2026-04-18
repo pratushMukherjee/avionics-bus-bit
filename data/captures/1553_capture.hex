@@ -1,0 +1,9 @@
+# Sample MIL-STD-1553 word stream (16-bit payload, hex, one per line).
+# Format: PAYLOAD_HEX  # description
+0x1845  # Command: RT=3 TR=0 SA=2 WC=5
+0x1234  # Data word 1
+0xABCD  # Data word 2
+0x5678  # Data word 3
+0x0F0F  # Data word 4
+0xF0F0  # Data word 5
+0x1800  # Status: RT=3, all flags clear
